@@ -31,10 +31,10 @@ uv sync --all-groups
 uv run python scripts/fetch_sodir.py   # -> data/raw (Sodir FactPages, FactMaps; not committed)
 uv run python scripts/build_data.py    # -> data/
 uv run python scripts/build_blocks.py  # -> data/ns_quarters.json (North Sea glyph map)
-uv run subscout build . --out _site    # -> the page
-uv run plate render _site --size a3-landscape --size a1-landscape --dpi 150 --density rich --legend rail --all-states --out _site/plates   # PDF + PNG plates (Plate)
+uv run python -m subscout build . --out _site    # -> the page
+uv run python -m plate render _site --size a3-landscape --size a1-landscape --dpi 150 --density rich --legend rail --all-states --out _site/plates   # PDF + PNG plates (Plate)
 uv run python scripts/build_plates_index.py _site   # -> _site/plates/index.html
-uv run pytest                          # checks against Sodir's series + every quoted number
+uv run python -m pytest                          # checks against Sodir's series + every quoted number
 ```
 
 Data: Sodir (Norwegian Offshore Directorate), NLOD 2.0; definitions in [`data/README.md`](data/README.md)
