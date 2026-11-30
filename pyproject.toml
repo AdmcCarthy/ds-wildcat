@@ -27,7 +27,7 @@ python-preference = "managed"
 package = false
 
 [tool.uv.sources]
-subscout = { git = "https://github.com/AdmcCarthy/core-subscout", tag = "v0.16.1" }
+subscout = { git = "https://github.com/AdmcCarthy/core-subscout", tag = "v0.16.3" }
 plate = { git = "https://github.com/AdmcCarthy/kit-plate", tag = "v0.1.0" }
 
 [tool.pytest.ini_options]
